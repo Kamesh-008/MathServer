@@ -1,0 +1,44 @@
+# Ex.03  Surface Area Of a Right Cylinder
+## Date: 01/12/2026
+
+## AIM:
+ To design a website to calculate the surface area of a right cylinder in the server side.
+
+
+## FORMULA:
+A = 2πRH + 2πR2
+A --> Area ( in m2 )
+ H --> Height
+ R --> Radius
+
+## DESIGN STEPS:
+
+### Step 1:
+Clone the repository from GitHub.
+
+### Step 2:
+Create Django Admin project.
+
+### Step 3:
+Create a New App under the Django Admin project.
+
+### Step 4:
+Create python programs for views and urls to perform server side processing.
+
+### Step 5:
+Create a HTML file to implement form based input and output.
+
+### Step 6:
+Publish the website in the given URL.
+
+## PROGRAM :
+
+
+## SERVER SIDE PROCESSING:
+
+
+## HOMEPAGE:
+
+
+## RESULT:
+The program for performing server side processing is completed successfully.
